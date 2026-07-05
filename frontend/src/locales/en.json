@@ -154,6 +154,16 @@
     "deleteDescription": "\"{{name}}\" and its occurrences will be deleted. Payments already recorded stay in the ledger.",
     "empty": "No bills for this month. Register the household's fixed expenses — power, water, internet, rent…"
   },
+  "budgets": {
+    "new": "New budget",
+    "edit": "Edit budget",
+    "monthlyLimit": "Monthly limit",
+    "selectCategory": "Pick a category",
+    "exceeded": "Over the limit by {{amount}}",
+    "deleteTitle": "Delete budget?",
+    "deleteDescription": "The budget for \"{{name}}\" will be removed. Entries are not affected.",
+    "empty": "No budgets yet. Pick an expense category and set a monthly cap to track it."
+  },
   "settings": {
     "profile": "Profile",
     "profileHint": "How you appear in the ledger.",

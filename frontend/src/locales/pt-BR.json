@@ -154,6 +154,16 @@
     "deleteDescription": "\"{{name}}\" e suas ocorrências serão excluídas. Pagamentos já lançados permanecem na caderneta.",
     "empty": "Nenhuma conta para este mês. Cadastre as despesas fixas da casa — luz, água, internet, aluguel…"
   },
+  "budgets": {
+    "new": "Novo orçamento",
+    "edit": "Editar orçamento",
+    "monthlyLimit": "Limite mensal",
+    "selectCategory": "Escolha a categoria",
+    "exceeded": "Estourou {{amount}} do limite",
+    "deleteTitle": "Excluir orçamento?",
+    "deleteDescription": "O orçamento de \"{{name}}\" será removido. Os lançamentos não são afetados.",
+    "empty": "Nenhum orçamento definido. Escolha uma categoria de despesa e defina um teto mensal para acompanhar."
+  },
   "settings": {
     "profile": "Perfil",
     "profileHint": "Como você aparece na caderneta.",

@@ -5,6 +5,7 @@ import { SplashScreen } from '@/components/SplashScreen'
 import { useAuth } from '@/lib/auth'
 import { AccountsPage } from '@/pages/AccountsPage'
 import { BillsPage } from '@/pages/BillsPage'
+import { BudgetsPage } from '@/pages/BudgetsPage'
 import { LoginPage } from '@/pages/auth/LoginPage'
 import { RegisterPage } from '@/pages/auth/RegisterPage'
 import { CategoriesPage } from '@/pages/CategoriesPage'
@@ -41,7 +42,7 @@ export default function App() {
           <Route path="transactions" element={<TransactionsPage />} />
           <Route path="accounts" element={<AccountsPage />} />
           <Route path="bills" element={<BillsPage />} />
-          <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />
+          <Route path="budgets" element={<BudgetsPage />} />
           <Route path="categories" element={<CategoriesPage />} />
           <Route path="settings" element={<SettingsPage />} />
         </Route>

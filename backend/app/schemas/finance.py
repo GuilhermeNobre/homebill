@@ -167,3 +167,17 @@ class OccurrencePay(BaseModel):
     account_id: int
     amount_cents: int | None = Field(default=None, gt=0)
     date: dt.date | None = None
+
+
+class BudgetUpsert(BaseModel):
+    category_id: int
+    monthly_limit_cents: int = Field(gt=0)
+
+
+class BudgetOut(BaseModel):
+    model_config = ConfigDict(from_attributes=True)
+
+    id: int
+    category_id: int
+    monthly_limit_cents: int
+    spent_cents: int = 0
