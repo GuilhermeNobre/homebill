@@ -8,6 +8,7 @@ import { LoginPage } from '@/pages/auth/LoginPage'
 import { RegisterPage } from '@/pages/auth/RegisterPage'
 import { CategoriesPage } from '@/pages/CategoriesPage'
 import { SettingsPage } from '@/pages/SettingsPage'
+import { TransactionsPage } from '@/pages/TransactionsPage'
 import { UnderConstruction } from '@/pages/UnderConstruction'
 
 function Protected() {
@@ -36,7 +37,7 @@ export default function App() {
       <Route element={<Protected />}>
         <Route element={<AppLayout />}>
           <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
-          <Route path="transactions" element={<UnderConstruction titleKey="nav.transactions" />} />
+          <Route path="transactions" element={<TransactionsPage />} />
           <Route path="accounts" element={<AccountsPage />} />
           <Route path="bills" element={<UnderConstruction titleKey="nav.bills" />} />
           <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />

@@ -95,6 +95,31 @@
     "deleteDescription": "The category \"{{name}}\" will be deleted forever. Categories in use can't be deleted — archive them instead.",
     "empty": "No categories here yet."
   },
+  "transactions": {
+    "new": "New entry",
+    "edit": "Edit entry",
+    "export": "Export CSV",
+    "expense": "Expense",
+    "income": "Income",
+    "transfer": "Transfer",
+    "description": "Description",
+    "amount": "Amount",
+    "date": "Date",
+    "account": "Account",
+    "fromAccount": "From account",
+    "toAccount": "To account",
+    "category": "Category",
+    "noCategory": "No category",
+    "selectAccount": "Pick an account",
+    "search": "Search by description…",
+    "allAccounts": "All accounts",
+    "allCategories": "All categories",
+    "allTypes": "All types",
+    "pageInfo": "Page {{page}} of {{lastPage}} · {{total}} entries",
+    "deleteTitle": "Delete entry?",
+    "deleteDescription": "The entry \"{{name}}\" will be erased from the ledger.",
+    "empty": "No entries this month. The page is blank — write down the first one."
+  },
   "settings": {
     "profile": "Profile",
     "profileHint": "How you appear in the ledger.",
@@ -116,6 +141,9 @@
     "not_found": "Record not found.",
     "account_has_transactions": "This account has transactions. Archive it instead of deleting.",
     "category_in_use": "This category is in use. Archive it instead of deleting.",
-    "category_exists": "A category with this name already exists."
+    "category_exists": "A category with this name already exists.",
+    "invalid_transfer_account": "Pick a destination account different from the origin.",
+    "category_type_mismatch": "The category doesn't match the entry type.",
+    "invalid_month": "Invalid month."
   }
 }

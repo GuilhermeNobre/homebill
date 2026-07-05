@@ -95,6 +95,31 @@
     "deleteDescription": "A categoria \"{{name}}\" será excluída para sempre. Categorias em uso não podem ser excluídas — arquive em vez disso.",
     "empty": "Nenhuma categoria por aqui."
   },
+  "transactions": {
+    "new": "Novo lançamento",
+    "edit": "Editar lançamento",
+    "export": "Exportar CSV",
+    "expense": "Despesa",
+    "income": "Receita",
+    "transfer": "Transferência",
+    "description": "Descrição",
+    "amount": "Valor",
+    "date": "Data",
+    "account": "Conta",
+    "fromAccount": "Da conta",
+    "toAccount": "Para a conta",
+    "category": "Categoria",
+    "noCategory": "Sem categoria",
+    "selectAccount": "Escolha a conta",
+    "search": "Buscar por descrição…",
+    "allAccounts": "Todas as contas",
+    "allCategories": "Todas as categorias",
+    "allTypes": "Todos os tipos",
+    "pageInfo": "Página {{page}} de {{lastPage}} · {{total}} lançamentos",
+    "deleteTitle": "Excluir lançamento?",
+    "deleteDescription": "O lançamento \"{{name}}\" será apagado da caderneta.",
+    "empty": "Nenhum lançamento neste mês. A página está em branco — anote o primeiro."
+  },
   "settings": {
     "profile": "Perfil",
     "profileHint": "Como você aparece na caderneta.",
@@ -116,6 +141,9 @@
     "not_found": "Registro não encontrado.",
     "account_has_transactions": "Esta conta tem lançamentos. Arquive em vez de excluir.",
     "category_in_use": "Esta categoria está em uso. Arquive em vez de excluir.",
-    "category_exists": "Já existe uma categoria com esse nome."
+    "category_exists": "Já existe uma categoria com esse nome.",
+    "invalid_transfer_account": "Escolha uma conta de destino diferente da origem.",
+    "category_type_mismatch": "A categoria não combina com o tipo do lançamento.",
+    "invalid_month": "Mês inválido."
   }
 }

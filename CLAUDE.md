@@ -59,7 +59,7 @@ O usuário exige UI única, **nada de "site genérico de IA"** (proibido: gradie
 1. ✅ Scaffold (commit `1829bf3`)
 2. ✅ Auth multiusuário + telas login/registro/ajustes (commit `ede62d6`)
 3. ✅ Contas + categorias: CRUD + seeds + saldo calculado (16 testes ok, migração `71cd9a3ebb74`); AccountsPage/CategoriesPage + i18n + rotas.
-4. ⬜ Lançamentos: CRUD + filtros mês/conta/categoria/tipo/busca + paginação; transferências; bloquear DELETE de conta com lançamentos (409 `account_has_transactions` — backend já pronto); export CSV (BOM UTF-8, `;` se pt-BR); tela com navegador de mês, quick-add (tabs receita/despesa/transferência), editar/excluir.
+4. ✅ Lançamentos: CRUD + filtros (mês/conta/categoria/tipo/busca) + paginação; transferências; export CSV (BOM, `;` + vírgula se pt-BR); TransactionsPage com navegador de mês + tabs no form; 24 testes.
 5. ⬜ Contas a pagar: CRUD bills + ocorrências (geração idempotente por mês), pagar `{account_id, amount?, date?}` cria transação vinculada / desfazer; tela mensal (previsto/pago/pendente/atrasado) + carimbo PAGO.
 6. ⬜ Orçamentos: upsert por categoria + gasto do mês; barras de progresso (verde→âmbar→ferrugem).
 7. ⬜ Dashboard: GET /dashboard?month= (saldo total+por conta, receitas×despesas do mês, por categoria, histórico 6 meses, próximas contas, orçamentos, últimos lançamentos); front com skill dataviz, grid assimétrico, count-up, Recharts.
