@@ -204,3 +204,33 @@
     background: color-mix(in oklab, var(--expense) 45%, transparent);
   }
 }
+
+/* Carimbo "PAGO" de caderneta — entra com animação de carimbada */
+@utility stamp {
+  display: inline-block;
+  rotate: -8deg;
+  border: 2px solid color-mix(in oklab, var(--income) 70%, transparent);
+  color: var(--income);
+  border-radius: 4px;
+  padding-inline: 0.4em;
+  font-family: var(--font-display);
+  font-weight: 650;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  animation: stamp-in 0.4s cubic-bezier(0.2, 1.4, 0.4, 1) both;
+}
+
+@keyframes stamp-in {
+  0% {
+    scale: 2.4;
+    opacity: 0;
+  }
+  55% {
+    scale: 0.92;
+    opacity: 1;
+  }
+  100% {
+    scale: 1;
+    opacity: 1;
+  }
+}

@@ -120,6 +120,40 @@
     "deleteDescription": "The entry \"{{name}}\" will be erased from the ledger.",
     "empty": "No entries this month. The page is blank — write down the first one."
   },
+  "bills": {
+    "new": "New bill",
+    "edit": "Edit bill",
+    "name": "Name",
+    "namePlaceholder": "E.g.: Power, Internet, Rent…",
+    "expectedAmount": "Expected amount",
+    "dueDay": "Due day",
+    "recurrence": "Recurrence",
+    "recurrences": {
+      "monthly": "Monthly",
+      "yearly": "Yearly",
+      "once": "One-time"
+    },
+    "startMonth": "Starting from",
+    "manage": "Manage bills",
+    "registered": "Registered bills",
+    "noneRegistered": "No bills registered.",
+    "deactivate": "Pause",
+    "activate": "Resume",
+    "expected": "Expected",
+    "paid": "Paid",
+    "pending": "Pending",
+    "overdue": "Overdue",
+    "overdueBadge": "Overdue",
+    "pay": "Pay",
+    "payTitle": "Record payment",
+    "payDescription": "Which account paid \"{{name}}\"?",
+    "confirmPay": "Confirm payment",
+    "paidStamp": "Paid",
+    "undo": "Undo payment",
+    "deleteTitle": "Delete bill?",
+    "deleteDescription": "\"{{name}}\" and its occurrences will be deleted. Payments already recorded stay in the ledger.",
+    "empty": "No bills for this month. Register the household's fixed expenses — power, water, internet, rent…"
+  },
   "settings": {
     "profile": "Profile",
     "profileHint": "How you appear in the ledger.",
@@ -144,6 +178,8 @@
     "category_exists": "A category with this name already exists.",
     "invalid_transfer_account": "Pick a destination account different from the origin.",
     "category_type_mismatch": "The category doesn't match the entry type.",
-    "invalid_month": "Invalid month."
+    "invalid_month": "Invalid month.",
+    "occurrence_already_paid": "This bill was already paid this month.",
+    "occurrence_not_paid": "This bill hasn't been paid yet."
   }
 }

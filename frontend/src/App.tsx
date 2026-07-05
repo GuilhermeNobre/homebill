@@ -4,6 +4,7 @@ import { AppLayout } from '@/components/layout/AppLayout'
 import { SplashScreen } from '@/components/SplashScreen'
 import { useAuth } from '@/lib/auth'
 import { AccountsPage } from '@/pages/AccountsPage'
+import { BillsPage } from '@/pages/BillsPage'
 import { LoginPage } from '@/pages/auth/LoginPage'
 import { RegisterPage } from '@/pages/auth/RegisterPage'
 import { CategoriesPage } from '@/pages/CategoriesPage'
@@ -39,7 +40,7 @@ export default function App() {
           <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
           <Route path="transactions" element={<TransactionsPage />} />
           <Route path="accounts" element={<AccountsPage />} />
-          <Route path="bills" element={<UnderConstruction titleKey="nav.bills" />} />
+          <Route path="bills" element={<BillsPage />} />
           <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />
           <Route path="categories" element={<CategoriesPage />} />
           <Route path="settings" element={<SettingsPage />} />

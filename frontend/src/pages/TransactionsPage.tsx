@@ -1,6 +1,5 @@
 import { useMutation, useQuery, useQueryClient } from '@tanstack/react-query'
 import { format } from 'date-fns'
-import { enUS, ptBR } from 'date-fns/locale'
 import {
   ArrowLeftRight,
   ChevronLeft,
@@ -27,6 +26,7 @@ import {
 } from '@/api/transactions'
 import type { Transaction, TransactionPayload, TransactionType } from '@/api/transactions'
 import { MoneyInput } from '@/components/MoneyInput'
+import { MonthNavigator, currentMonth } from '@/components/MonthNavigator'
 import { PageHeader } from '@/components/layout/PageHeader'
 import {
   AlertDialog,
@@ -56,16 +56,6 @@ import { useAuth } from '@/lib/auth'
 import { formatCents } from '@/lib/money'
 
 const PAGE_SIZE = 50
-
-function currentMonth(): string {
-  return format(new Date(), 'yyyy-MM')
-}
-
-function shiftMonth(month: string, delta: number): string {
-  const [year, mon] = month.split('-').map(Number)
-  const shifted = new Date(year, mon - 1 + delta, 1)
-  return format(shifted, 'yyyy-MM')
-}
 
 interface FormState {
   type: TransactionType
@@ -248,7 +238,6 @@ export function TransactionsPage() {
   const { user } = useAuth()
   const queryClient = useQueryClient()
   const currency = user?.currency ?? 'BRL'
-  const dateLocale = i18n.language.startsWith('pt') ? ptBR : enUS
 
   const [month, setMonth] = useState(currentMonth)
   const [page, setPage] = useState(1)
@@ -320,15 +309,6 @@ export function TransactionsPage() {
   const total = data?.total ?? 0
   const lastPage = Math.max(1, Math.ceil(total / PAGE_SIZE))
 
-  const monthLabel = format(new Date(`${month}-01T00:00:00`), 'MMMM yyyy', {
-    locale: dateLocale,
-  })
-
-  const changeMonth = (delta: number) => {
-    setMonth((value) => shiftMonth(value, delta))
-    setPage(1)
-  }
-
   const amountDisplay = (tx: Transaction) => {
     if (tx.type === 'income')
       return <span className="amount text-income">+{formatCents(tx.amount_cents, currency, i18n.language)}</span>
@@ -359,17 +339,13 @@ export function TransactionsPage() {
       />
 
       <div className="mb-4 flex flex-wrap items-center gap-3">
-        <div className="flex items-center rounded-md border bg-card">
-          <Button variant="ghost" size="icon" className="size-9" onClick={() => changeMonth(-1)}>
-            <ChevronLeft className="size-4" />
-          </Button>
-          <span className="font-display min-w-36 px-1 text-center text-sm font-semibold capitalize">
-            {monthLabel}
-          </span>
-          <Button variant="ghost" size="icon" className="size-9" onClick={() => changeMonth(1)}>
-            <ChevronRight className="size-4" />
-          </Button>
-        </div>
+        <MonthNavigator
+          value={month}
+          onChange={(value) => {
+            setMonth(value)
+            setPage(1)
+          }}
+        />
 
         <div className="relative min-w-44 flex-1 sm:max-w-xs">
           <Search className="pointer-events-none absolute top-1/2 left-3 size-4 -translate-y-1/2 text-muted-foreground" />

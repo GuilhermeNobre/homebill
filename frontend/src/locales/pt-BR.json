@@ -120,6 +120,40 @@
     "deleteDescription": "O lançamento \"{{name}}\" será apagado da caderneta.",
     "empty": "Nenhum lançamento neste mês. A página está em branco — anote o primeiro."
   },
+  "bills": {
+    "new": "Nova conta a pagar",
+    "edit": "Editar conta a pagar",
+    "name": "Nome",
+    "namePlaceholder": "Ex.: Luz, Internet, Aluguel…",
+    "expectedAmount": "Valor previsto",
+    "dueDay": "Dia do vencimento",
+    "recurrence": "Recorrência",
+    "recurrences": {
+      "monthly": "Mensal",
+      "yearly": "Anual",
+      "once": "Única"
+    },
+    "startMonth": "A partir de",
+    "manage": "Gerenciar contas",
+    "registered": "Contas cadastradas",
+    "noneRegistered": "Nenhuma conta cadastrada.",
+    "deactivate": "Pausar",
+    "activate": "Reativar",
+    "expected": "Previsto",
+    "paid": "Pago",
+    "pending": "Pendente",
+    "overdue": "Atrasado",
+    "overdueBadge": "Atrasada",
+    "pay": "Pagar",
+    "payTitle": "Registrar pagamento",
+    "payDescription": "De qual conta saiu o pagamento de \"{{name}}\"?",
+    "confirmPay": "Confirmar pagamento",
+    "paidStamp": "Pago",
+    "undo": "Desfazer pagamento",
+    "deleteTitle": "Excluir conta a pagar?",
+    "deleteDescription": "\"{{name}}\" e suas ocorrências serão excluídas. Pagamentos já lançados permanecem na caderneta.",
+    "empty": "Nenhuma conta para este mês. Cadastre as despesas fixas da casa — luz, água, internet, aluguel…"
+  },
   "settings": {
     "profile": "Perfil",
     "profileHint": "Como você aparece na caderneta.",
@@ -144,6 +178,8 @@
     "category_exists": "Já existe uma categoria com esse nome.",
     "invalid_transfer_account": "Escolha uma conta de destino diferente da origem.",
     "category_type_mismatch": "A categoria não combina com o tipo do lançamento.",
-    "invalid_month": "Mês inválido."
+    "invalid_month": "Mês inválido.",
+    "occurrence_already_paid": "Esta conta já foi paga neste mês.",
+    "occurrence_not_paid": "Esta conta ainda não foi paga."
   }
 }
