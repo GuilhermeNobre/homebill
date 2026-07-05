@@ -1,0 +1,24 @@
+# Dados locais (SQLite)
+data/*.db
+data/*.db-*
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+.pytest_cache/
+.ruff_cache/
+
+# Node
+node_modules/
+frontend/dist/
+
+# Ambiente
+.env
+.env.local
+
+# Editores / SO
+.idea/
+.vscode/
+*.swp
+.DS_Store

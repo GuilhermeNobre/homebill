@@ -1,0 +1,33 @@
+{
+  "app": {
+    "name": "Homebill",
+    "tagline": "Your personal finance hub"
+  },
+  "nav": {
+    "dashboard": "Overview",
+    "transactions": "Transactions",
+    "accounts": "Accounts",
+    "bills": "Bills",
+    "budgets": "Budgets",
+    "categories": "Categories",
+    "settings": "Settings",
+    "logout": "Sign out"
+  },
+  "common": {
+    "underConstruction": "This part of the ledger is still being written — coming in the next stage.",
+    "loading": "Loading…",
+    "save": "Save",
+    "cancel": "Cancel",
+    "delete": "Delete",
+    "edit": "Edit",
+    "close": "Close",
+    "confirm": "Confirm",
+    "back": "Back",
+    "theme": "Theme",
+    "themeLight": "Light",
+    "themeDark": "Dark",
+    "themeSystem": "System",
+    "language": "Language",
+    "openMenu": "Open menu"
+  }
+}

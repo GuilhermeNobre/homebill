@@ -1,0 +1,33 @@
+{
+  "app": {
+    "name": "Homebill",
+    "tagline": "Seu centro financeiro pessoal"
+  },
+  "nav": {
+    "dashboard": "Visão geral",
+    "transactions": "Lançamentos",
+    "accounts": "Contas",
+    "bills": "Contas a pagar",
+    "budgets": "Orçamentos",
+    "categories": "Categorias",
+    "settings": "Ajustes",
+    "logout": "Sair"
+  },
+  "common": {
+    "underConstruction": "Esta parte da caderneta ainda está sendo escrita — chega na próxima etapa.",
+    "loading": "Carregando…",
+    "save": "Salvar",
+    "cancel": "Cancelar",
+    "delete": "Excluir",
+    "edit": "Editar",
+    "close": "Fechar",
+    "confirm": "Confirmar",
+    "back": "Voltar",
+    "theme": "Tema",
+    "themeLight": "Claro",
+    "themeDark": "Escuro",
+    "themeSystem": "Sistema",
+    "language": "Idioma",
+    "openMenu": "Abrir menu"
+  }
+}
