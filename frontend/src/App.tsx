@@ -3,8 +3,10 @@ import { Navigate, Outlet, Route, Routes, useLocation } from 'react-router'
 import { AppLayout } from '@/components/layout/AppLayout'
 import { SplashScreen } from '@/components/SplashScreen'
 import { useAuth } from '@/lib/auth'
+import { AccountsPage } from '@/pages/AccountsPage'
 import { LoginPage } from '@/pages/auth/LoginPage'
 import { RegisterPage } from '@/pages/auth/RegisterPage'
+import { CategoriesPage } from '@/pages/CategoriesPage'
 import { SettingsPage } from '@/pages/SettingsPage'
 import { UnderConstruction } from '@/pages/UnderConstruction'
 
@@ -35,10 +37,10 @@ export default function App() {
         <Route element={<AppLayout />}>
           <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
           <Route path="transactions" element={<UnderConstruction titleKey="nav.transactions" />} />
-          <Route path="accounts" element={<UnderConstruction titleKey="nav.accounts" />} />
+          <Route path="accounts" element={<AccountsPage />} />
           <Route path="bills" element={<UnderConstruction titleKey="nav.bills" />} />
           <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />
-          <Route path="categories" element={<UnderConstruction titleKey="nav.categories" />} />
+          <Route path="categories" element={<CategoriesPage />} />
           <Route path="settings" element={<SettingsPage />} />
         </Route>
       </Route>

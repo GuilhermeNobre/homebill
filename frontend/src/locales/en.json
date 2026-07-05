@@ -59,6 +59,42 @@
       "passwordMismatch": "Passwords don't match"
     }
   },
+  "accounts": {
+    "new": "New account",
+    "edit": "Edit account",
+    "name": "Name",
+    "type": "Type",
+    "initialBalance": "Initial balance",
+    "color": "Color",
+    "totalBalance": "Total balance",
+    "totalHint_one": "Across {{count}} active account",
+    "totalHint_other": "Across {{count}} active accounts",
+    "archive": "Archive",
+    "unarchive": "Unarchive",
+    "archived": "Archived",
+    "deleteTitle": "Delete account?",
+    "deleteDescription": "The account \"{{name}}\" will be deleted forever. Accounts with transactions can't be deleted — archive them instead.",
+    "empty": "No accounts yet. Start by noting down where the household money lives."
+  },
+  "accountType": {
+    "checking": "Checking",
+    "savings": "Savings",
+    "cash": "Cash",
+    "investment": "Investment",
+    "other": "Other"
+  },
+  "categories": {
+    "expenses": "Expenses",
+    "incomeTitle": "Income",
+    "new": "New category",
+    "edit": "Edit category",
+    "name": "Name",
+    "color": "Color",
+    "archivedBadge": "Archived",
+    "deleteTitle": "Delete category?",
+    "deleteDescription": "The category \"{{name}}\" will be deleted forever. Categories in use can't be deleted — archive them instead.",
+    "empty": "No categories here yet."
+  },
   "settings": {
     "profile": "Profile",
     "profileHint": "How you appear in the ledger.",
@@ -76,6 +112,10 @@
     "email_already_registered": "This email already has an account.",
     "registration_disabled": "Registration is disabled on this installation.",
     "invalid_current_password": "Current password doesn't match.",
-    "not_authenticated": "Your session expired. Sign in again."
+    "not_authenticated": "Your session expired. Sign in again.",
+    "not_found": "Record not found.",
+    "account_has_transactions": "This account has transactions. Archive it instead of deleting.",
+    "category_in_use": "This category is in use. Archive it instead of deleting.",
+    "category_exists": "A category with this name already exists."
   }
 }

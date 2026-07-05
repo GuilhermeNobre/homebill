@@ -59,6 +59,42 @@
       "passwordMismatch": "As senhas não conferem"
     }
   },
+  "accounts": {
+    "new": "Nova conta",
+    "edit": "Editar conta",
+    "name": "Nome",
+    "type": "Tipo",
+    "initialBalance": "Saldo inicial",
+    "color": "Cor",
+    "totalBalance": "Saldo total",
+    "totalHint_one": "Somando {{count}} conta ativa",
+    "totalHint_other": "Somando {{count}} contas ativas",
+    "archive": "Arquivar",
+    "unarchive": "Desarquivar",
+    "archived": "Arquivadas",
+    "deleteTitle": "Excluir conta?",
+    "deleteDescription": "A conta \"{{name}}\" será excluída para sempre. Contas com lançamentos não podem ser excluídas — arquive em vez disso.",
+    "empty": "Nenhuma conta registrada ainda. Comece anotando onde o dinheiro da casa mora."
+  },
+  "accountType": {
+    "checking": "Conta corrente",
+    "savings": "Poupança",
+    "cash": "Dinheiro",
+    "investment": "Investimento",
+    "other": "Outra"
+  },
+  "categories": {
+    "expenses": "Despesas",
+    "incomeTitle": "Receitas",
+    "new": "Nova categoria",
+    "edit": "Editar categoria",
+    "name": "Nome",
+    "color": "Cor",
+    "archivedBadge": "Arquivada",
+    "deleteTitle": "Excluir categoria?",
+    "deleteDescription": "A categoria \"{{name}}\" será excluída para sempre. Categorias em uso não podem ser excluídas — arquive em vez disso.",
+    "empty": "Nenhuma categoria por aqui."
+  },
   "settings": {
     "profile": "Perfil",
     "profileHint": "Como você aparece na caderneta.",
@@ -76,6 +112,10 @@
     "email_already_registered": "Este e-mail já tem uma conta.",
     "registration_disabled": "O cadastro está desativado nesta instalação.",
     "invalid_current_password": "A senha atual não confere.",
-    "not_authenticated": "Sua sessão expirou. Entre novamente."
+    "not_authenticated": "Sua sessão expirou. Entre novamente.",
+    "not_found": "Registro não encontrado.",
+    "account_has_transactions": "Esta conta tem lançamentos. Arquive em vez de excluir.",
+    "category_in_use": "Esta categoria está em uso. Arquive em vez de excluir.",
+    "category_exists": "Já existe uma categoria com esse nome."
   }
 }

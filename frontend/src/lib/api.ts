@@ -12,6 +12,10 @@ export class ApiError extends Error {
   }
 }
 
+export function errorCode(error: unknown): string {
+  return error instanceof ApiError ? error.code : 'unknown_error'
+}
+
 export function getToken(): string | null {
   return localStorage.getItem(TOKEN_KEY)
 }

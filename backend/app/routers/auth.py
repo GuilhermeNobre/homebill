@@ -13,6 +13,7 @@ from app.schemas.auth import (
     UserOut,
 )
 from app.security import create_access_token, hash_password, verify_password
+from app.services.seed import seed_default_categories
 
 router = APIRouter(prefix="/auth", tags=["auth"])
 
@@ -39,6 +40,8 @@ def register(payload: RegisterRequest, db: DbSession) -> TokenResponse:
         currency=payload.currency,
     )
     db.add(user)
+    db.flush()
+    seed_default_categories(db, user)
     db.commit()
     db.refresh(user)
 
