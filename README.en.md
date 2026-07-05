@@ -61,7 +61,11 @@ make lint
 ### Demo data
 
 ```bash
+# in development
 cd backend && uv run python -m app.seed_demo
+
+# running via Docker
+docker compose exec homebill uv run --no-sync python -m app.seed_demo
 ```
 
 Creates the `demo@homebill.app` user (password `demo1234`) with sample accounts, transactions, bills and budgets.
