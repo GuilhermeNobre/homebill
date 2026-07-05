@@ -1,4 +1,4 @@
-.PHONY: dev-back dev-front test lint migrate build
+.PHONY: dev-back dev-front test lint migrate build seed-demo
 
 # Sobe a API em modo de desenvolvimento (http://localhost:8000)
 dev-back:
@@ -20,3 +20,7 @@ migrate:
 
 build:
 	cd frontend && npm run build
+
+# Cria o usuário demo@homebill.app com dados de exemplo
+seed-demo:
+	cd backend && uv run python -m app.seed_demo

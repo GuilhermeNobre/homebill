@@ -1,0 +1,14 @@
+services:
+  homebill:
+    build: .
+    ports:
+      - "8000:8000"
+    volumes:
+      # O banco SQLite fica em ./data no host — faça backup deste diretório.
+      - ./data:/data
+    environment:
+      # Gere uma chave própria: openssl rand -hex 32
+      HOMEBILL_SECRET_KEY: ${HOMEBILL_SECRET_KEY:-troque-esta-chave-por-uma-aleatoria}
+      # Desative (false) depois de criar os usuários da casa.
+      HOMEBILL_ALLOW_REGISTRATION: ${HOMEBILL_ALLOW_REGISTRATION:-true}
+    restart: unless-stopped
