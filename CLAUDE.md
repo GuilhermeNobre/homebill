@@ -62,7 +62,7 @@ O usuário exige UI única, **nada de "site genérico de IA"** (proibido: gradie
 4. ✅ Lançamentos: CRUD + filtros (mês/conta/categoria/tipo/busca) + paginação; transferências; export CSV (BOM, `;` + vírgula se pt-BR); TransactionsPage com navegador de mês + tabs no form; 24 testes.
 5. ✅ Contas a pagar: CRUD bills + ocorrências idempotentes (`app/services/bills.py`, due_day ajustado ao fim do mês); pagar cria transação vinculada / desfazer remove; BillsPage mensal (previsto/pago/pendente-atrasado) + carimbo PAGO (`stamp` no index.css); 30 testes.
 6. ✅ Orçamentos: PUT upsert por categoria (só expense) + `spent_by_category()` em `routers/budgets.py`; BudgetsPage com barras verde→âmbar(75%)→ferrugem(100%); 33 testes.
-7. ⬜ Dashboard: GET /dashboard?month= (saldo total+por conta, receitas×despesas do mês, por categoria, histórico 6 meses, próximas contas, orçamentos, últimos lançamentos); front com skill dataviz, grid assimétrico, count-up, Recharts.
+7. ✅ Dashboard: GET /dashboard?month= agregado (saldo, fluxo do mês, por categoria, histórico 6m, contas, orçamentos, recentes); DashboardPage com grid assimétrico, count-up no saldo, barras + donut Recharts. Cores de marca de gráfico validadas pela skill dataviz: `--income-mark`/`--expense-mark` no index.css (todas as checagens PASS nos 2 modos — não trocar sem revalidar); 35 testes.
 8. ⬜ Docker (multi-stage front→python, uvicorn serve SPA — `settings.static_dir` já suportado em `app/main.py`; compose com volume ./data) + seed demo + READMEs completos + revisão en + verificação final.
 
 ## Verificação de cada etapa

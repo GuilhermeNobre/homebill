@@ -164,6 +164,24 @@
     "deleteDescription": "The budget for \"{{name}}\" will be removed. Entries are not affected.",
     "empty": "No budgets yet. Pick an expense category and set a monthly cap to track it."
   },
+  "dashboard": {
+    "subtitle": "The household summary for this month.",
+    "totalBalance": "Total balance",
+    "monthIncome": "Money in",
+    "monthExpense": "Money out",
+    "monthNet": "Net result",
+    "history": "Last 6 months",
+    "byCategory": "Expenses by category",
+    "noExpenses": "No expenses this month.",
+    "uncategorized": "Uncategorized",
+    "others": "Others",
+    "upcomingBills": "Upcoming bills",
+    "noBills": "Nothing to pay this month.",
+    "noBudgets": "No budgets set.",
+    "recent": "Latest entries",
+    "seeAll": "See all",
+    "emptyHint": "The ledger is blank. Start by adding a bank account — then record income, expenses and the month's bills."
+  },
   "settings": {
     "profile": "Profile",
     "profileHint": "How you appear in the ledger.",

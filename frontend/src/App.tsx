@@ -9,9 +9,9 @@ import { BudgetsPage } from '@/pages/BudgetsPage'
 import { LoginPage } from '@/pages/auth/LoginPage'
 import { RegisterPage } from '@/pages/auth/RegisterPage'
 import { CategoriesPage } from '@/pages/CategoriesPage'
+import { DashboardPage } from '@/pages/DashboardPage'
 import { SettingsPage } from '@/pages/SettingsPage'
 import { TransactionsPage } from '@/pages/TransactionsPage'
-import { UnderConstruction } from '@/pages/UnderConstruction'
 
 function Protected() {
   const { user } = useAuth()
@@ -38,7 +38,7 @@ export default function App() {
 
       <Route element={<Protected />}>
         <Route element={<AppLayout />}>
-          <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
+          <Route index element={<DashboardPage />} />
           <Route path="transactions" element={<TransactionsPage />} />
           <Route path="accounts" element={<AccountsPage />} />
           <Route path="bills" element={<BillsPage />} />

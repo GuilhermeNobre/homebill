@@ -89,8 +89,10 @@
     --input: oklch(0.8698 0.0161 92);
     --ring: oklch(0.5949 0.0682 163);
     --income: oklch(0.4964 0.1022 158);
+    --income-mark: oklch(0.58 0.1022 158);
     --income-soft: oklch(0.4964 0.1022 158 / 12%);
     --expense: oklch(0.5188 0.1316 32);
+    --expense-mark: oklch(0.44 0.1316 32);
     --expense-soft: oklch(0.5188 0.1316 32 / 12%);
     --warning: oklch(0.6512 0.1177 74);
     --warning-soft: oklch(0.6512 0.1177 74 / 16%);
@@ -134,8 +136,10 @@
     --input: oklch(0.9269 0.0136 94 / 15%);
     --ring: oklch(0.7538 0.0921 162);
     --income: oklch(0.7684 0.1121 158);
+    --income-mark: oklch(0.66 0.1121 158);
     --income-soft: oklch(0.7684 0.1121 158 / 14%);
     --expense: oklch(0.7237 0.1225 35);
+    --expense-mark: oklch(0.54 0.1225 35);
     --expense-soft: oklch(0.7237 0.1225 35 / 14%);
     --warning: oklch(0.795 0.1128 80);
     --warning-soft: oklch(0.795 0.1128 80 / 16%);

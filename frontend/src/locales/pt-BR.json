@@ -164,6 +164,24 @@
     "deleteDescription": "O orçamento de \"{{name}}\" será removido. Os lançamentos não são afetados.",
     "empty": "Nenhum orçamento definido. Escolha uma categoria de despesa e defina um teto mensal para acompanhar."
   },
+  "dashboard": {
+    "subtitle": "O resumo da casa neste mês.",
+    "totalBalance": "Saldo total",
+    "monthIncome": "Entradas do mês",
+    "monthExpense": "Saídas do mês",
+    "monthNet": "Resultado",
+    "history": "Últimos 6 meses",
+    "byCategory": "Despesas por categoria",
+    "noExpenses": "Nenhuma despesa neste mês.",
+    "uncategorized": "Sem categoria",
+    "others": "Outras",
+    "upcomingBills": "Próximas contas",
+    "noBills": "Nada a pagar neste mês.",
+    "noBudgets": "Nenhum orçamento definido.",
+    "recent": "Últimos lançamentos",
+    "seeAll": "Ver tudo",
+    "emptyHint": "A caderneta está em branco. Comece cadastrando uma conta bancária — depois registre entradas, saídas e as contas do mês."
+  },
   "settings": {
     "profile": "Perfil",
     "profileHint": "Como você aparece na caderneta.",
