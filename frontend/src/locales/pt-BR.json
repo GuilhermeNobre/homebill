@@ -17,6 +17,7 @@
     "underConstruction": "Esta parte da caderneta ainda está sendo escrita — chega na próxima etapa.",
     "loading": "Carregando…",
     "save": "Salvar",
+    "saved": "Salvo!",
     "cancel": "Cancelar",
     "delete": "Excluir",
     "edit": "Editar",
@@ -29,5 +30,52 @@
     "themeSystem": "Sistema",
     "language": "Idioma",
     "openMenu": "Abrir menu"
+  },
+  "auth": {
+    "loginTitle": "Abrir a caderneta",
+    "loginSubtitle": "Bom te ver por aqui de novo.",
+    "registerTitle": "Criar sua conta",
+    "registerSubtitle": "Alguns segundos e a casa começa a se organizar.",
+    "name": "Nome",
+    "email": "E-mail",
+    "password": "Senha",
+    "confirmPassword": "Confirmar senha",
+    "currentPassword": "Senha atual",
+    "newPassword": "Nova senha",
+    "confirmNewPassword": "Confirmar nova senha",
+    "submitLogin": "Entrar",
+    "submitRegister": "Criar conta",
+    "noAccount": "Ainda não tem conta?",
+    "createOne": "Criar uma agora",
+    "haveAccount": "Já tem conta?",
+    "signIn": "Entrar",
+    "registrationDisabled": "O cadastro de novas contas está desativado nesta instalação do Homebill.",
+    "coverQuote": "A caderneta de contas da casa, agora digital.",
+    "validation": {
+      "invalidEmail": "Informe um e-mail válido",
+      "nameRequired": "Informe seu nome",
+      "passwordRequired": "Informe sua senha",
+      "passwordMin": "A senha precisa de pelo menos 8 caracteres",
+      "passwordMismatch": "As senhas não conferem"
+    }
+  },
+  "settings": {
+    "profile": "Perfil",
+    "profileHint": "Como você aparece na caderneta.",
+    "preferences": "Preferências",
+    "preferencesHint": "Idioma, moeda e aparência.",
+    "security": "Segurança",
+    "securityHint": "Troque sua senha de acesso.",
+    "currency": "Moeda",
+    "currencyHint": "Todos os valores são registrados e exibidos nessa moeda.",
+    "changePassword": "Alterar senha"
+  },
+  "errors": {
+    "unknown_error": "Algo deu errado. Tente de novo.",
+    "invalid_credentials": "E-mail ou senha incorretos.",
+    "email_already_registered": "Este e-mail já tem uma conta.",
+    "registration_disabled": "O cadastro está desativado nesta instalação.",
+    "invalid_current_password": "A senha atual não confere.",
+    "not_authenticated": "Sua sessão expirou. Entre novamente."
   }
 }

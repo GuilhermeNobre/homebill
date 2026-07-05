@@ -54,6 +54,8 @@
     --color-warning: var(--warning);
     --color-warning-soft: var(--warning-soft);
     --color-paper-line: var(--paper-line);
+    --color-notebook: var(--notebook);
+    --color-notebook-foreground: var(--notebook-foreground);
     --radius-sm: calc(var(--radius) * 0.6);
     --radius-md: calc(var(--radius) * 0.8);
     --radius-lg: var(--radius);
@@ -93,6 +95,9 @@
     --warning: oklch(0.6512 0.1177 74);
     --warning-soft: oklch(0.6512 0.1177 74 / 16%);
     --paper-line: oklch(0.2765 0.0208 166 / 8%);
+    /* Capa da caderneta (verde profundo, estável nos dois temas) */
+    --notebook: oklch(0.33 0.055 166);
+    --notebook-foreground: oklch(0.955 0.011 92);
     --chart-1: oklch(0.5049 0.0855 163);
     --chart-2: oklch(0.5807 0.1191 38);
     --chart-3: oklch(0.7207 0.1074 85);
@@ -135,6 +140,8 @@
     --warning: oklch(0.795 0.1128 80);
     --warning-soft: oklch(0.795 0.1128 80 / 16%);
     --paper-line: oklch(0.9269 0.0136 94 / 7%);
+    --notebook: oklch(0.2823 0.0462 168);
+    --notebook-foreground: oklch(0.9269 0.0136 94);
     --chart-1: oklch(0.7263 0.0964 162);
     --chart-2: oklch(0.7237 0.1225 38);
     --chart-3: oklch(0.8054 0.1036 85);

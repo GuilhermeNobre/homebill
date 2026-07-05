@@ -1,20 +1,48 @@
-import { Navigate, Route, Routes } from 'react-router'
+import { Navigate, Outlet, Route, Routes, useLocation } from 'react-router'
 
 import { AppLayout } from '@/components/layout/AppLayout'
+import { SplashScreen } from '@/components/SplashScreen'
+import { useAuth } from '@/lib/auth'
+import { LoginPage } from '@/pages/auth/LoginPage'
+import { RegisterPage } from '@/pages/auth/RegisterPage'
+import { SettingsPage } from '@/pages/SettingsPage'
 import { UnderConstruction } from '@/pages/UnderConstruction'
+
+function Protected() {
+  const { user } = useAuth()
+  const location = useLocation()
+  if (user === undefined) return <SplashScreen />
+  if (!user) return <Navigate to="/login" replace state={{ from: location.pathname }} />
+  return <Outlet />
+}
+
+function AnonymousOnly() {
+  const { user } = useAuth()
+  if (user === undefined) return <SplashScreen />
+  if (user) return <Navigate to="/" replace />
+  return <Outlet />
+}
 
 export default function App() {
   return (
     <Routes>
-      <Route element={<AppLayout />}>
-        <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
-        <Route path="transactions" element={<UnderConstruction titleKey="nav.transactions" />} />
-        <Route path="accounts" element={<UnderConstruction titleKey="nav.accounts" />} />
-        <Route path="bills" element={<UnderConstruction titleKey="nav.bills" />} />
-        <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />
-        <Route path="categories" element={<UnderConstruction titleKey="nav.categories" />} />
-        <Route path="settings" element={<UnderConstruction titleKey="nav.settings" />} />
+      <Route element={<AnonymousOnly />}>
+        <Route path="login" element={<LoginPage />} />
+        <Route path="register" element={<RegisterPage />} />
       </Route>
+
+      <Route element={<Protected />}>
+        <Route element={<AppLayout />}>
+          <Route index element={<UnderConstruction titleKey="nav.dashboard" />} />
+          <Route path="transactions" element={<UnderConstruction titleKey="nav.transactions" />} />
+          <Route path="accounts" element={<UnderConstruction titleKey="nav.accounts" />} />
+          <Route path="bills" element={<UnderConstruction titleKey="nav.bills" />} />
+          <Route path="budgets" element={<UnderConstruction titleKey="nav.budgets" />} />
+          <Route path="categories" element={<UnderConstruction titleKey="nav.categories" />} />
+          <Route path="settings" element={<SettingsPage />} />
+        </Route>
+      </Route>
+
       <Route path="*" element={<Navigate to="/" replace />} />
     </Routes>
   )

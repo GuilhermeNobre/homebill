@@ -8,6 +8,7 @@ import './lib/i18n'
 
 import App from './App'
 import { Toaster } from '@/components/ui/sonner'
+import { AuthProvider } from '@/lib/auth'
 import { ThemeProvider } from '@/lib/theme'
 
 const queryClient = new QueryClient({
@@ -20,10 +21,12 @@ createRoot(document.getElementById('root')!).render(
   <StrictMode>
     <ThemeProvider>
       <QueryClientProvider client={queryClient}>
-        <BrowserRouter>
-          <App />
-          <Toaster />
-        </BrowserRouter>
+        <AuthProvider>
+          <BrowserRouter>
+            <App />
+            <Toaster />
+          </BrowserRouter>
+        </AuthProvider>
       </QueryClientProvider>
     </ThemeProvider>
   </StrictMode>,

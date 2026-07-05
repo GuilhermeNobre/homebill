@@ -2,6 +2,7 @@ import {
   ArrowRightLeft,
   BookOpenText,
   Landmark,
+  LogOut,
   Menu,
   PiggyBank,
   ReceiptText,
@@ -10,12 +11,21 @@ import {
 } from 'lucide-react'
 import { useState } from 'react'
 import { useTranslation } from 'react-i18next'
-import { NavLink, Outlet } from 'react-router'
+import { NavLink, Outlet, useNavigate } from 'react-router'
 
 import { BrandMark } from '@/components/brand'
 import { ThemeToggle } from '@/components/layout/ThemeToggle'
 import { Button } from '@/components/ui/button'
+import {
+  DropdownMenu,
+  DropdownMenuContent,
+  DropdownMenuItem,
+  DropdownMenuLabel,
+  DropdownMenuSeparator,
+  DropdownMenuTrigger,
+} from '@/components/ui/dropdown-menu'
 import { Sheet, SheetContent, SheetTitle, SheetTrigger } from '@/components/ui/sheet'
+import { useAuth } from '@/lib/auth'
 import { cn } from '@/lib/utils'
 
 const NAV_ITEMS = [
@@ -75,6 +85,58 @@ function NavItems({ onNavigate }: { onNavigate?: () => void }) {
   )
 }
 
+function initialsOf(name: string): string {
+  return name
+    .split(/\s+/)
+    .filter(Boolean)
+    .map((word) => word[0])
+    .slice(0, 2)
+    .join('')
+    .toUpperCase()
+}
+
+function UserMenu() {
+  const { t } = useTranslation()
+  const { user, logout } = useAuth()
+  const navigate = useNavigate()
+
+  if (!user) return null
+
+  return (
+    <DropdownMenu>
+      <DropdownMenuTrigger asChild>
+        <Button variant="ghost" className="h-auto w-full justify-start gap-2.5 px-3 py-2">
+          <span className="flex size-7 shrink-0 items-center justify-center rounded-full bg-primary/15 font-display text-[13px] font-semibold text-primary">
+            {initialsOf(user.name)}
+          </span>
+          <span className="min-w-0 flex-1 truncate text-left text-sm">{user.name}</span>
+        </Button>
+      </DropdownMenuTrigger>
+      <DropdownMenuContent side="top" align="start" className="w-56">
+        <DropdownMenuLabel className="truncate text-xs font-normal text-muted-foreground">
+          {user.email}
+        </DropdownMenuLabel>
+        <DropdownMenuSeparator />
+        <DropdownMenuItem onClick={() => navigate('/settings')}>
+          <SlidersHorizontal className="size-4" /> {t('nav.settings')}
+        </DropdownMenuItem>
+        <DropdownMenuItem variant="destructive" onClick={logout}>
+          <LogOut className="size-4" /> {t('nav.logout')}
+        </DropdownMenuItem>
+      </DropdownMenuContent>
+    </DropdownMenu>
+  )
+}
+
+function SidebarFooter() {
+  return (
+    <div className="mt-auto flex flex-col gap-1 border-t border-sidebar-border pt-3">
+      <UserMenu />
+      <ThemeToggle />
+    </div>
+  )
+}
+
 export function AppLayout() {
   const { t } = useTranslation()
   const [mobileOpen, setMobileOpen] = useState(false)
@@ -87,9 +149,7 @@ export function AppLayout() {
           <Brand />
         </div>
         <NavItems />
-        <div className="mt-auto border-t border-sidebar-border pt-3">
-          <ThemeToggle />
-        </div>
+        <SidebarFooter />
       </aside>
 
       <div className="flex min-w-0 flex-1 flex-col">
@@ -101,15 +161,13 @@ export function AppLayout() {
                 <Menu className="size-5" />
               </Button>
             </SheetTrigger>
-            <SheetContent side="left" className="margin-rule w-64 bg-sidebar px-3 pt-5">
+            <SheetContent side="left" className="margin-rule flex w-64 flex-col bg-sidebar px-3 pt-5 pb-4">
               <SheetTitle className="sr-only">{t('app.name')}</SheetTitle>
               <div className="px-3 pb-6">
                 <Brand />
               </div>
               <NavItems onNavigate={() => setMobileOpen(false)} />
-              <div className="mt-auto border-t border-sidebar-border pt-3 pb-4">
-                <ThemeToggle />
-              </div>
+              <SidebarFooter />
             </SheetContent>
           </Sheet>
           <BrandMark className="size-6" />

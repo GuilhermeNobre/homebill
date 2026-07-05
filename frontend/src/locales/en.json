@@ -17,6 +17,7 @@
     "underConstruction": "This part of the ledger is still being written — coming in the next stage.",
     "loading": "Loading…",
     "save": "Save",
+    "saved": "Saved!",
     "cancel": "Cancel",
     "delete": "Delete",
     "edit": "Edit",
@@ -29,5 +30,52 @@
     "themeSystem": "System",
     "language": "Language",
     "openMenu": "Open menu"
+  },
+  "auth": {
+    "loginTitle": "Open the ledger",
+    "loginSubtitle": "Good to see you again.",
+    "registerTitle": "Create your account",
+    "registerSubtitle": "A few seconds and the house starts getting organized.",
+    "name": "Name",
+    "email": "Email",
+    "password": "Password",
+    "confirmPassword": "Confirm password",
+    "currentPassword": "Current password",
+    "newPassword": "New password",
+    "confirmNewPassword": "Confirm new password",
+    "submitLogin": "Sign in",
+    "submitRegister": "Create account",
+    "noAccount": "Don't have an account yet?",
+    "createOne": "Create one now",
+    "haveAccount": "Already have an account?",
+    "signIn": "Sign in",
+    "registrationDisabled": "Registration of new accounts is disabled on this Homebill installation.",
+    "coverQuote": "The household ledger, now digital.",
+    "validation": {
+      "invalidEmail": "Enter a valid email",
+      "nameRequired": "Enter your name",
+      "passwordRequired": "Enter your password",
+      "passwordMin": "Password needs at least 8 characters",
+      "passwordMismatch": "Passwords don't match"
+    }
+  },
+  "settings": {
+    "profile": "Profile",
+    "profileHint": "How you appear in the ledger.",
+    "preferences": "Preferences",
+    "preferencesHint": "Language, currency and appearance.",
+    "security": "Security",
+    "securityHint": "Change your password.",
+    "currency": "Currency",
+    "currencyHint": "All amounts are recorded and displayed in this currency.",
+    "changePassword": "Change password"
+  },
+  "errors": {
+    "unknown_error": "Something went wrong. Try again.",
+    "invalid_credentials": "Wrong email or password.",
+    "email_already_registered": "This email already has an account.",
+    "registration_disabled": "Registration is disabled on this installation.",
+    "invalid_current_password": "Current password doesn't match.",
+    "not_authenticated": "Your session expired. Sign in again."
   }
 }

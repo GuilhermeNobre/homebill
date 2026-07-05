@@ -13,7 +13,7 @@ class Settings(BaseSettings):
         extra="ignore",
     )
 
-    secret_key: str = "dev-secret-nao-use-em-producao"
+    secret_key: str = "dev-secret-nao-use-em-producao-troque-no-.env"
     data_dir: Path = REPO_DIR / "data"
     token_expire_days: int = 7
     allow_registration: bool = True
